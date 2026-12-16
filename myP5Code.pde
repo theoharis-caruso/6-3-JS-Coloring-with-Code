@@ -11,17 +11,36 @@ void draw(){
   strokeWeight(1);
 
   //💡⬇️⬇️⬇️💡 Your Code For This Unit Goes Here
+  background(131, 215, 234);
+
+   //The Hat
+  fill(255,0,0);
+  rect(170,40,60,60);
+
+  //The arms
+  line(171,170,96,228);
+  line(240,170,300,228)
   
   // The ground
-  rect(0, 300, 400, 100);  
+  fill(133, 199, 154);
+  rect(0, 300, 400, 100); 
+  
 
   // The sun
+  fill(255, 203, 61);
   ellipse(80, 64, 100, 100);  
+   
+   
 
   // The snowman
+  fill(255,255,255);
   ellipse(200, 300, 150, 150);
   ellipse(200, 200, 100, 100);
   ellipse(200, 120, 75, 75);
+
+//The Hat
+fill(255,0,0);
+rect(140,83,120,10)
   
 
 }
